@@ -3,6 +3,7 @@
 
  I'm Kinza Saeed
 A passionate Agentic AI Developer || Frontend Developer || GIAIC Karachi
+🏅 Ambassador, Digital Youth Hub, Governor House Sindh .
 
 Email Me 👉 ✉️ kinzasaeed688@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
